@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4f1">
+    <meta name="description" content="Crea mockups editoriales y digitales con formatos y escenas personalizables.">
+    <title>forma — Mockups con contexto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="forma inicio">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>forma<span class="brand-period">.</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a class="nav-active" href="#crear">Crear</a>
+        <a href="#inspiracion">Inspiración</a>
+        <a href="#acerca">Acerca de</a>
+      </nav>
+      <button class="avatar-button" type="button" aria-label="Tu perfil">J</button>
+    </header>
+
+    <main id="crear">
+      <section class="intro">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-dot"></span> TU ESTUDIO DE MOCKUPS</div>
+          <h1>Diseño con<br><span>otro contexto.</span></h1>
+          <p class="intro-copy">Presenta tu trabajo editorial y digital en escenas que le hacen justicia.</p>
+        </div>
+        <div class="intro-note">
+          <span class="note-icon" aria-hidden="true">✳</span>
+          <span>Una buena presentación<br>cambia la perspectiva.</span>
+        </div>
+      </section>
+
+      <section class="workspace" aria-label="Creador de mockups">
+        <aside class="control-panel">
+          <div class="panel-heading">
+            <div>
+              <span class="section-kicker">01 — CONFIGURA</span>
+              <h2>Tu mockup</h2>
+            </div>
+            <span class="step-count">1 de 3</span>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="artwork-input"><span class="number">01</span> Tu diseño</label>
+            <label class="upload-zone" id="upload-zone" for="artwork-input">
+              <input id="artwork-input" type="file" accept="image/png,image/jpeg,image/webp">
+              <span class="upload-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M5 14.5v3A2.5 2.5 0 0 0 7.5 20h9a2.5 2.5 0 0 0 2.5-2.5v-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="upload-title" id="upload-title">Arrastra tu diseño aquí</span>
+              <span class="upload-subtitle" id="upload-subtitle">o <span>explora archivos</span> · PNG, JPG, WEBP</span>
+            </label>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label"><span class="number">02</span> Tipo de proyecto</label>
+            <div class="category-grid" role="group" aria-label="Tipo de proyecto">
+              <button class="category-button selected" type="button" data-category="libro"><span class="category-icon">▤</span>Libros</button>
+              <button class="category-button" type="button" data-category="revista"><span class="category-icon">▥</span>Revistas</button>
+              <button class="category-button" type="button" data-category="social"><span class="category-icon">▣</span>Redes</button>
+              <button class="category-button" type="button" data-category="web"><span class="category-icon">⌘</span>Web</button>
+              <button class="category-button" type="button" data-category="afiche"><span class="category-icon">▧</span>Afiches</button>
+              <button class="category-button" type="button" data-category="otro"><span class="category-icon">＋</span>Otros</button>
+            </div>
+          </div>
+
+          <div class="field-group format-group">
+            <label class="field-label" for="format-select"><span class="number">03</span> Formato y tamaño</label>
+            <select id="format-select" aria-label="Formato">
+              <option value="trade">Libro · Trade 15 × 23 cm</option>
+              <option value="pocket">Libro · Bolsillo 11 × 18 cm</option>
+              <option value="square">Cuadrado · 21 × 21 cm</option>
+              <option value="custom">Tamaño personalizado</option>
+            </select>
+            <div class="dimensions">
+              <label><span>Ancho</span><span class="dimension-input"><input id="width-input" type="number" min="1" max="5000" value="1500" aria-label="Ancho en píxeles"><span>px</span></span></label>
+              <span class="dimension-x">×</span>
+              <label><span>Alto</span><span class="dimension-input"><input id="height-input" type="number" min="1" max="5000" value="2300" aria-label="Alto en píxeles"><span>px</span></span></label>
+              <button class="lock-button" id="ratio-lock" type="button" aria-label="Proporción bloqueada" aria-pressed="true" title="Mantener proporción">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="5" y="10" width="14" height="11" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M8 10V7a4 4 0 1 1 8 0v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="field-group scene-group">
+            <label class="field-label"><span class="number">04</span> Escena</label>
+            <div class="scene-options" role="group" aria-label="Selecciona una escena">
+              <button class="scene-option selected" type="button" data-scene="estudio">
+                <span class="scene-swatch swatch-studio"><i></i></span>
+                <span>Estudio</span>
+              </button>
+              <button class="scene-option" type="button" data-scene="escritorio">
+                <span class="scene-swatch swatch-desk"><i></i></span>
+                <span>Escritorio</span>
+              </button>
+              <button class="scene-option" type="button" data-scene="calido">
+                <span class="scene-swatch swatch-warm"><i></i></span>
+                <span>Luz cálida</span>
+              </button>
+            </div>
+          </div>
+
+          <button class="generate-button" id="generate-button" type="button">
+            <span>Generar mockup</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="privacy-note"><span>♧</span> Tu diseño se procesa en tu navegador.</p>
+        </aside>
+
+        <section class="preview-panel" aria-label="Vista previa del mockup">
+          <div class="preview-toolbar">
+            <div class="preview-heading">
+              <span class="section-kicker">02 — PREVISUALIZA</span>
+              <h2>Vista previa</h2>
+            </div>
+            <div class="preview-actions">
+              <span class="live-indicator"><i></i> EN VIVO</span>
+              <button class="icon-button" id="download-button" type="button" aria-label="Descargar mockup en JPG a 300 ppp" title="Descargar JPG · 300 ppp">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 17v2a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="canvas-wrap">
+            <div class="canvas-topline"><span id="preview-label">LIBRO · TRADE</span><span id="preview-size">1500 × 2300 px</span></div>
+            <canvas id="mockup-canvas" width="2400" height="1600" aria-label="Previsualización generada del mockup"></canvas>
+            <div class="canvas-caption"><span>ESCENA 01</span><span id="scene-caption">ESTUDIO · LUZ SUAVE</span></div>
+          </div>
+          <div class="preview-footer">
+            <div class="format-summary"><span class="summary-icon">✳</span><span id="summary-text">Libro en formato trade</span><span class="export-spec">JPG · 300 ppp</span></div>
+            <button class="text-button" id="change-scene-button" type="button">Cambiar escena <span>↗</span></button>
+          </div>
+          <div class="toast" id="toast" role="status" aria-live="polite"></div>
+        </section>
+      </section>
+      <footer class="page-footer" id="acerca"><span>FORMA STUDIO</span><span>Hecho para que tus ideas se vean en su mejor forma.</span><span id="inspiracion">© 2025</span></footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
