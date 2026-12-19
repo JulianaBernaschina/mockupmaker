@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f5f4f1">
-    <meta name="description" content="Crea mockups editoriales y digitales con formatos y escenas personalizables.">
+    <meta name="description" content="Sube tus diseños editoriales o digitales y aplícalos automáticamente a mockups fotográficos.">
     <title>forma — Mockups con contexto</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,7 +30,7 @@
         <div>
           <div class="eyebrow"><span class="eyebrow-dot"></span> TU ESTUDIO DE MOCKUPS</div>
           <h1>Diseño con<br><span>otro contexto.</span></h1>
-          <p class="intro-copy">Presenta tu trabajo editorial y digital en escenas que le hacen justicia.</p>
+          <p class="intro-copy">Sube tu diseño. Lo integramos en escenas fotográficas reales, automáticamente.</p>
         </div>
         <div class="intro-note">
           <span class="note-icon" aria-hidden="true">✳</span>
@@ -91,21 +91,8 @@
           </div>
 
           <div class="field-group scene-group">
-            <label class="field-label"><span class="number">04</span> Escena</label>
-            <div class="scene-options" role="group" aria-label="Selecciona una escena">
-              <button class="scene-option selected" type="button" data-scene="estudio">
-                <span class="scene-swatch swatch-studio"><i></i></span>
-                <span>Estudio</span>
-              </button>
-              <button class="scene-option" type="button" data-scene="escritorio">
-                <span class="scene-swatch swatch-desk"><i></i></span>
-                <span>Escritorio</span>
-              </button>
-              <button class="scene-option" type="button" data-scene="calido">
-                <span class="scene-swatch swatch-warm"><i></i></span>
-                <span>Luz cálida</span>
-              </button>
-            </div>
+            <label class="field-label"><span class="number">04</span> Plantillas fotográficas</label>
+            <div class="template-options" id="template-options" role="group" aria-label="Selecciona una plantilla fotográfica"></div>
           </div>
 
           <button class="generate-button" id="generate-button" type="button">
@@ -140,7 +127,7 @@
           <div class="toast" id="toast" role="status" aria-live="polite"></div>
         </section>
       </section>
-      <footer class="page-footer" id="acerca"><span>FORMA STUDIO</span><span>Hecho para que tus ideas se vean en su mejor forma.</span><span id="inspiracion">© 2025</span></footer>
+      <footer class="page-footer" id="acerca"><span>FORMA STUDIO</span><span>Fotografías: <a href="https://unsplash.com/license" target="_blank" rel="noreferrer">Unsplash</a> · Tu diseño se procesa localmente.</span><span id="inspiracion">© 2025</span></footer>
     </main>
     <script src="app.js"></script>
   </body>

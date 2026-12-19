@@ -109,18 +109,12 @@ select:focus, input:focus { border-color: #9fbd62; }
 .lock-button[aria-pressed="false"] { color: #b1b1aa; background: #fafaf8; }
 .lock-button svg { width: 15px; height: 15px; }
 
-.scene-options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.scene-option { border: 1px solid transparent; background: transparent; border-radius: 5px; padding: 3px 3px 5px; display: flex; flex-direction: column; gap: 5px; align-items: stretch; color: #777972; font-size: 9px; cursor: pointer; }
-.scene-option.selected { color: #485237; border-color: #dce7c7; background: #fafbf6; }
-.scene-swatch { display: block; height: 38px; border-radius: 3px; position: relative; overflow: hidden; }
-.scene-swatch::before { content: ""; position: absolute; width: 23px; height: 28px; left: calc(50% - 11px); top: 7px; background: #f7f5ef; border-radius: 1px; box-shadow: 2px 3px 5px #282a262b; transform: rotate(-8deg); }
-.scene-swatch i { position: absolute; height: 7px; left: 0; right: 0; bottom: 0; background: #d6d2c8; }
-.swatch-studio { background: linear-gradient(140deg, #ecebe4, #d8d8cf); }
-.swatch-studio i { background: #cccabf; }
-.swatch-desk { background: linear-gradient(140deg, #d5c7b1, #a58c6e); }
-.swatch-desk i { background: #927658; }
-.swatch-warm { background: linear-gradient(140deg, #ead5b7, #d4ae83); }
-.swatch-warm i { background: #bb8e62; }
+.template-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.template-option { min-width: 0; border: 1px solid #eeede9; border-radius: 4px; background: #fff; padding: 4px; text-align: left; color: #777972; font-size: 9px; cursor: pointer; transition: border-color .18s, background .18s; }
+.template-option:hover { border-color: #cdd9b2; }
+.template-option.selected { border-color: #a4c765; background: #f7faef; box-shadow: inset 0 0 0 1px #e2eccb; color: #39462a; }
+.template-option img { display: block; width: 100%; height: 54px; object-fit: cover; border-radius: 2px; margin-bottom: 5px; }
+.template-option span { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; padding: 0 2px 2px; }
 
 .generate-button { margin-top: 3px; width: 100%; border: 0; border-radius: 4px; background: #bfe56c; color: #28321d; height: 43px; padding: 0 14px; display: flex; justify-content: center; align-items: center; gap: 12px; font-size: 11px; font-weight: 700; cursor: pointer; transition: background .18s, transform .18s; }
 .generate-button:hover { background: #b1db58; transform: translateY(-1px); }
@@ -137,11 +131,11 @@ select:focus, input:focus { border-color: #9fbd62; }
 .icon-button { width: 32px; height: 32px; display: grid; place-items: center; border: 1px solid #e8e7e2; background: white; border-radius: 4px; color: #696b62; cursor: pointer; }
 .icon-button:hover { border-color: #afc986; color: #536637; }
 .icon-button svg { width: 16px; height: 16px; }
-.canvas-wrap { padding: 10px; background: #f5f4f1; border: 1px solid #eeede9; border-radius: 4px; }
+.canvas-wrap { padding: 10px; background: #f5f4f1; border: 1px solid #eeede9; border-radius: 4px; display: flex; flex-direction: column; }
 .canvas-topline, .canvas-caption { display: flex; justify-content: space-between; align-items: center; color: #9a9b93; font-size: 8px; font-weight: 600; letter-spacing: .7px; }
 .canvas-topline { padding: 1px 3px 8px; }
 #preview-label { color: #75796b; }
-#mockup-canvas { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; border-radius: 2px; }
+#mockup-canvas { display: block; width: auto; height: auto; max-width: 100%; max-height: 56vh; align-self: center; border-radius: 2px; }
 .canvas-caption { padding: 8px 3px 1px; font-size: 7px; letter-spacing: .8px; }
 .preview-footer { display: flex; justify-content: space-between; align-items: center; margin: auto 0 0; min-height: 55px; }
 .format-summary { display: flex; align-items: center; gap: 8px; color: #797b73; font-size: 10px; }
@@ -154,6 +148,7 @@ select:focus, input:focus { border-color: #9fbd62; }
 .toast.show { transform: translateY(0); opacity: 1; }
 .page-footer { border-top: 1px solid var(--line); margin-top: 32px; min-height: 55px; display: flex; align-items: center; justify-content: space-between; color: #a1a198; font-size: 9px; }
 .page-footer span:first-child { color: #76796e; font-weight: 700; letter-spacing: 1px; }
+.page-footer a { color: inherit; text-underline-offset: 2px; }
 
 @media (min-width: 1400px) {
   main { padding-left: 0; padding-right: 0; }
