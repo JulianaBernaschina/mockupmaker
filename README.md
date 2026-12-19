@@ -21,3 +21,8 @@ Las fotografías de muestra están en `assets/templates/`. Se obtuvieron de
 Unsplash y se distribuyen bajo la [licencia de Unsplash](https://unsplash.com/license).
 Las áreas de impresión de cada plantilla están definidas en `app.js`; al añadir
 otra fotografía, configura allí los cuatro vértices de su superficie.
+
+El enlace de Mockup World abre el catálogo original filtrado por categoría. Sus
+descargas son PSD alojados por los creadores: revisa la licencia de cada uno.
+La app no copia ni redistribuye esos archivos; la aplicación automática actual
+usa las plantillas fotográficas locales.

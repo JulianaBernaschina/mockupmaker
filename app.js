@@ -46,6 +46,15 @@ const categoryNames = {
   otro: "Diseño",
 };
 
+const mockupWorldCategories = {
+  libro: "https://www.mockupworld.co/free/category/books/",
+  revista: "https://www.mockupworld.co/free/category/paper-books/",
+  social: "https://www.mockupworld.co/free/category/iphone/",
+  web: "https://www.mockupworld.co/free/category/macbook/",
+  afiche: "https://www.mockupworld.co/free/category/posters-pictures/",
+  otro: "https://www.mockupworld.co/all-mockups/",
+};
+
 const templates = {
   libro: [
     {
@@ -138,6 +147,7 @@ const uploadTitle = document.querySelector("#upload-title");
 const uploadSubtitle = document.querySelector("#upload-subtitle");
 const ratioLock = document.querySelector("#ratio-lock");
 const templateOptions = document.querySelector("#template-options");
+const mockupWorldLink = document.querySelector("#mockupworld-link");
 const imageCache = new Map();
 let category = "libro";
 let artwork = null;
@@ -357,6 +367,11 @@ function updatePreview() {
   render();
 }
 
+function updateMockupWorldLink() {
+  mockupWorldLink.href = mockupWorldCategories[category];
+  mockupWorldLink.setAttribute("aria-label", `Explorar plantillas de ${categoryNames[category]} en Mockup World`);
+}
+
 function addJpegResolution(bytes, dpi) {
   if (bytes[0] !== 0xff || bytes[1] !== 0xd8) {
     throw new Error("El navegador devolvió una imagen JPEG no válida.");
@@ -443,6 +458,7 @@ document.querySelectorAll(".category-button").forEach((button) => {
     category = button.dataset.category;
     setFormatOptions(category);
     renderTemplateOptions(category);
+    updateMockupWorldLink();
   });
 });
 
@@ -526,3 +542,4 @@ document.querySelector("#download-button").addEventListener("click", () => {
 
 renderTemplateOptions(category);
 setFormatOptions(category);
+updateMockupWorldLink();
